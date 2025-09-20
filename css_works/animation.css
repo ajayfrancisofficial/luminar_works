@@ -1,0 +1,33 @@
+div {
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    margin-top: 200px;
+    margin-left: 200px;
+    animation: anim 3s ease-in-out 2s infinite ;
+    /* transition: 1s ease-in-out; */
+}
+div:hover{animation-play-state: paused;}
+
+@keyframes anim {
+    0% {
+        width: 20px;
+        background-color: red;
+        transform: rotate(0deg);
+
+    }
+
+    50% {
+        width: 150px;
+        background-color: green;
+        transform: rotate(180deg);
+    }
+100%{width: 300px;
+background-color: yellowgreen;
+transform: rotate(360deg); }
+
+}
+a{text-decoration: none;
+    font-size: xx-large;
+    color: rgb(32, 255, 24);
+}

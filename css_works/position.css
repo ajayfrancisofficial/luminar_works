@@ -1,0 +1,23 @@
+#box1 {
+    width: 25%;
+    height: 400px;
+    background-color: aqua;
+position: relative;
+/* relative should be in parent class
+in order to be the child in 50% left inside the parnt class */
+
+}
+#box2{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    position: absolute;
+    left: 50%;
+}
+
+/* postion :
+static
+absolute
+relative
+fixed
+sticky */

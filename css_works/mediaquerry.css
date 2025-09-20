@@ -1,0 +1,22 @@
+div {
+    height: 400px;
+    color: antiquewhite;
+    background-color: black;
+
+    /* }conditions can be given in @ media as shown
+max-width,max-height,min-width,min-height, etc...
+multiple conditions can be given using "and" */
+
+    @media(orientation:portrait) {
+        div {
+            color: brown;
+        }
+
+        h1 {
+            font-size: smaller;
+        }
+
+        span {
+            display: none;
+        }
+    }

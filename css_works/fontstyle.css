@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+body {
+    background-color: black;
+}
+
+h1 {
+    color: rgb(116, 245, 12);
+    text-align: center;
+}
+
+p {
+    color: white;
+    font-size: large;
+    font-family: 'Shadows Into Light', cursive;
+}

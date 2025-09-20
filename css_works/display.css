@@ -1,0 +1,41 @@
+.row {
+    /* height: 300px; */
+    background-color: black;
+    display: flex;
+    /* flex defaultly in row wise */
+    /* to make it column wise use  */
+    /* flex-direction: column; */
+    /* so justify content makes vertical and align items makes horizontal changes */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    justify-content: space-evenly;
+    /* justify-content: center; */
+    /*justify content is used for horizontal changes  */
+    /* align items is used for vertical changes */
+    align-items: center;
+    flex-wrap: wrap;
+    /* flex wrap is used for making responsive pages..ie nerver shrink ...ie size does not depend on window size*/
+}
+
+.col {
+    border: 2px gray solid;
+    height: 200px;
+    width: 200px;
+    margin-top: 50px;
+}
+
+.col1 {
+    background-color: aquamarine;
+}
+
+.col2 {
+    background-color: rgb(19, 17, 146);
+}
+
+.col3 {
+    background-color: rgb(126, 21, 33);
+}
+
+.col4 {
+    background-color: rgb(152, 189, 18);
+}
